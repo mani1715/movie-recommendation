@@ -1,0 +1,8 @@
+46fda378741a027b89e68ee9a62759c9
+
+
+these is the api key for the TMDB web
+
+
+https://www.themoviedb.org/settings/api
+these is the link for TMDB 
